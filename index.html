@@ -80,114 +80,129 @@
         <main class="site-main">
             <h1>Добро пожаловать в NetHistory</h1>
 
-            <p>Этот сайт расскажет об истории развития интернета - от первых идей XIX века до современности. Вы узнаете,
-                как появились первые компьютерные сети, как был придуман протокол TCP/IP, кто создал Всемирную паутину и
-                как интернет стал частью повседневной жизни миллиардов людей.</p>
-            <figure class="site-figure">
-                <img src="images/internet-history.jpg" srcset="images/internet-history-small.jpg 400w,
-                images/internet-history-medium.jpg 800w,
-                images/internet-history.jpg 1200w" sizes="(max-width: 768px) 100vw, 800px"
-                    alt="Хронология развития интернета: от ARPANET до наших дней" title="История развития интернета"
-                    loading="lazy" class="site-figure__img">
-                <figcaption class="site-figure__caption">
-                    Хронология развития интернета: от ARPANET до современности
-                </figcaption>
-            </figure>
-            <h2>Что такое интернет</h2>
+            <section>
+                <p>Этот сайт расскажет об истории развития интернета - от первых идей XIX века до современности. Вы
+                    узнаете,
+                    как появились первые компьютерные сети, как был придуман протокол TCP/IP, кто создал Всемирную
+                    паутину и
+                    как интернет стал частью повседневной жизни миллиардов людей.</p>
+                <figure class="site-figure">
+                    <picture>
+                        <source srcset="images/internet-history-small.webp 400w,
+                                 images/internet-history-medium.webp 800w,
+                                 images/internet-history.webp 1200w" sizes="(max-width: 768px) 100vw, 800px"
+                            type="image/webp">
+                        <img src="images/internet-history.jpg" srcset="images/internet-history-small.jpg 400w,
+                             images/internet-history-medium.jpg 800w,
+                             images/internet-history.jpg 1200w" sizes="(max-width: 768px) 100vw, 800px"
+                            alt="Хронология развития интернета: от ARPANET до наших дней"
+                            title="История развития интернета" loading="lazy" class="site-figure__img">
+                    </picture>
+                    <figcaption class="site-figure__caption">
+                        Хронология развития интернета: от ARPANET до современности
+                    </figcaption>
+                </figure>
+            </section>
 
-            <p><strong>Интернет</strong> - это глобальная сеть компьютеров, соединённых между собой. Слово «интернет»
-                происходит от <em>internetwork</em> - «объединение сетей». Это не одна большая сеть, а множество сетей,
-                которые соединены и могут обмениваться данными друг с другом.</p>
+            <section>
+                <h2>Что такое интернет</h2>
+                <p><strong>Интернет</strong> - это глобальная сеть компьютеров, соединённых между собой. Слово
+                    «интернет»
+                    происходит от <em>internetwork</em> - «объединение сетей». Это не одна большая сеть, а множество
+                    сетей,
+                    которые соединены и могут обмениваться данными друг с другом.</p>
+                <p>Сегодня через интернет работают, учатся, общаются, платят за покупки, смотрят видео и управляют
+                    устройствами. Без него невозможно представить современный мир - но так было не всегда. Интернет
+                    прошёл
+                    долгий путь от военного проекта до глобальной инфраструктуры.</p>
+            </section>
 
-            <p>Сегодня через интернет работают, учатся, общаются, платят за покупки, смотрят видео и управляют
-                устройствами. Без него невозможно представить современный мир - но так было не всегда. Интернет прошёл
-                долгий путь от военного проекта до глобальной инфраструктуры.</p>
+            <section>
+                <h2>Что вы найдёте на сайте</h2>
+                <ul>
+                    <li><strong>1830–1960</strong> - предыстория: телеграф, первые вычислительные машины, идея
+                        глобальной
+                        сети.</li>
+                    <li><strong>ARPANET</strong> - первая компьютерная сеть и её первые четыре узла.</li>
+                    <li><strong>TCP/IP</strong> - протоколы, на которых работает весь современный интернет.</li>
+                    <li><strong>WWW</strong> - Всемирная паутина Тима Бернерса-Ли и первый сайт.</li>
+                    <li><strong>WEB 1.0</strong> - эпоха статичного веба, первые браузеры.</li>
+                    <li><strong>WEB 2.0</strong> - соцсети, блоги, интерактивность.</li>
+                    <li><strong>Современность</strong> - мобильный интернет, облака, IoT, ИИ.</li>
+                </ul>
+            </section>
 
-            <h2>Что вы найдёте на сайте</h2>
+            <section>
+                <h2>Хронология ключевых событий</h2>
+                <p>Ниже - краткая хронология самых важных дат в истории интернета.</p>
+                <table class="site-table uk-table uk-table-divider uk-table-hover">
+                    <caption>Ключевые даты в истории интернета</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Год</th>
+                            <th scope="col">Событие</th>
+                            <th scope="col">Значение</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><time datetime="1969">1969</time></td>
+                            <td>Запуск ARPANET</td>
+                            <td>Первая компьютерная сеть</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="1974">1974</time></td>
+                            <td>Идея TCP/IP</td>
+                            <td>Серф и Кан описали единый протокол</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="1983">1983</time></td>
+                            <td>Переход ARPANET на TCP/IP</td>
+                            <td>«День рождения» современного интернета</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="1989">1989</time></td>
+                            <td>Идея WWW</td>
+                            <td>Тим Бернерс-Ли предложил Всемирную паутину</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="1991">1991</time></td>
+                            <td>Первый сайт</td>
+                            <td>Запущен info.cern.ch</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="1993">1993</time></td>
+                            <td>Браузер Mosaic</td>
+                            <td>Первый графический браузер</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="1998">1998</time></td>
+                            <td>Появление Google</td>
+                            <td>Новый способ поиска информации</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="2007">2007</time></td>
+                            <td>Запуск iPhone</td>
+                            <td>Начало мобильной эпохи интернета</td>
+                        </tr>
+                        <tr>
+                            <td><time datetime="2019">2019</time></td>
+                            <td>Запуск 5G</td>
+                            <td>Гигабитные скорости в мобильной сети</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
 
-            <ul>
-                <li><strong>1830–1960</strong> - предыстория: телеграф, первые вычислительные машины, идея глобальной
-                    сети.</li>
-                <li><strong>ARPANET</strong> - первая компьютерная сеть и её первые четыре узла.</li>
-                <li><strong>TCP/IP</strong> - протоколы, на которых работает весь современный интернет.</li>
-                <li><strong>WWW</strong> - Всемирная паутина Тима Бернерса-Ли и первый сайт.</li>
-                <li><strong>WEB 1.0</strong> - эпоха статичного веба, первые браузеры.</li>
-                <li><strong>WEB 2.0</strong> - соцсети, блоги, интерактивность.</li>
-                <li><strong>Современность</strong> - мобильный интернет, облака, IoT, ИИ.</li>
-            </ul>
-
-            <h2>Хронология ключевых событий</h2>
-
-            <p>Ниже - краткая хронология самых важных дат в истории интернета.</p>
-
-            <table class="site-table">
-                <caption>Ключевые даты в истории интернета</caption>
-                <thead>
-                    <tr>
-                        <th>Год</th>
-                        <th>Событие</th>
-                        <th>Значение</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1969</td>
-                        <td>Запуск ARPANET</td>
-                        <td>Первая компьютерная сеть</td>
-                    </tr>
-                    <tr>
-                        <td>1974</td>
-                        <td>Идея TCP/IP</td>
-                        <td>Серф и Кан описали единый протокол</td>
-                    </tr>
-                    <tr>
-                        <td>1983</td>
-                        <td>Переход ARPANET на TCP/IP</td>
-                        <td>«День рождения» современного интернета</td>
-                    </tr>
-                    <tr>
-                        <td>1989</td>
-                        <td>Идея WWW</td>
-                        <td>Тим Бернерс-Ли предложил Всемирную паутину</td>
-                    </tr>
-                    <tr>
-                        <td>1991</td>
-                        <td>Первый сайт</td>
-                        <td>Запущен info.cern.ch</td>
-                    </tr>
-                    <tr>
-                        <td>1993</td>
-                        <td>Браузер Mosaic</td>
-                        <td>Первый графический браузер</td>
-                    </tr>
-                    <tr>
-                        <td>1998</td>
-                        <td>Появление Google</td>
-                        <td>Новый способ поиска информации</td>
-                    </tr>
-                    <tr>
-                        <td>2007</td>
-                        <td>Запуск iPhone</td>
-                        <td>Начало мобильной эпохи интернета</td>
-                    </tr>
-                    <tr>
-                        <td>2019</td>
-                        <td>Запуск 5G</td>
-                        <td>Гигабитные скорости в мобильной сети</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <h2>Видео об истории интернета</h2>
-
-            <p>Ниже - документальный ролик об истории развития интернета.</p>
-
-            <div class="video-wrap">
-                <iframe src="https://rutube.ru/play/embed/d0083237b05b97cfdaebb13094d44443/" allowfullscreen
-                    title="История интернета">
-                </iframe>
-            </div>
-
+            <section>
+                <h2>Видео об истории интернета</h2>
+                <p>Ниже - документальный ролик об истории развития интернета.</p>
+                <div class="video-wrap">
+                    <iframe src="https://rutube.ru/play/embed/d0083237b05b97cfdaebb13094d44443/" allowfullscreen
+                        title="История интернета">
+                    </iframe>
+                </div>
+            </section>
         </main>
 
         <!-- Сайдбар -->
@@ -241,6 +256,7 @@
             <div class="sidebar-block">
                 <h3 class="sidebar-block__title">Случайный факт</h3>
                 <p id="randomFact" class="sidebar-fact">Загрузка...</p>
+                <p class="sidebar-hint">Обновляется при перезагрузке страницы</p>
             </div>
 
             <div class="sidebar-block">
@@ -264,7 +280,7 @@
             <div class="site-footer__col">
                 <h4>Связь</h4>
                 <ul>
-                    <li>Email: <a href="krybakova296@gmail.com">krybakova296@gmail.com</a></li>
+                    <li>Email: <a href="mailto:krybakova296@gmail.com">krybakova296@gmail.com</a></li>
                     <li>ВК: <a href="https://vk.ru/k__rybakova">vk.com/k__rybakova</a></li>
                 </ul>
             </div>
